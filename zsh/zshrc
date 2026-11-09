@@ -176,3 +176,14 @@ claude-ds() {
   export CLAUDE_CODE_AUTO_COMPACT_WINDOW="786432"
   command claude "$@"
 }
+
+# Android emulators: `emu` lists, `emu <name>` runs (detached)
+emu() {
+  local bin="$ANDROID_HOME/emulator/emulator"
+  if [[ -z "$1" ]]; then
+    "$bin" -list-avds
+  else
+    nohup "$bin" -avd "$1" >/dev/null 2>&1 &
+    disown
+  fi
+}
