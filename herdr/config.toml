@@ -71,3 +71,7 @@ delivery = "system"
 [theme]
 name = "dracula"
 auto_switch = false
+
+[ui.sidebar.agents]
+# Line 1: state icon + workspace + tab. Line 2: pane name (rename_pane label).
+rows = [["state_icon", "workspace", "tab"], ["pane"]]
