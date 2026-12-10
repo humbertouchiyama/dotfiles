@@ -187,3 +187,6 @@ emu() {
     disown
   fi
 }
+
+# Unity CLI
+if [ -f "/Users/humbertocosta/.unity/env" ]; then . "/Users/humbertocosta/.unity/env"; fi

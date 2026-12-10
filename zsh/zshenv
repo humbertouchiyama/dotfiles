@@ -21,3 +21,6 @@ name() { herdr agent rename "$HERDR_PANE_ID" "$1" >/dev/null 2>&1; }
 # Note: NO /rename injection — sending keystrokes into the pane that's running
 # Claude interrupts its turn. For the Claude session title, type /rename natively;
 # a Stop hook mirrors it to the herdr name (see ~/.claude/hooks/herdr-sync-title.sh).
+
+# Unity CLI
+if [ -f "/Users/humbertocosta/.unity/env" ]; then . "/Users/humbertocosta/.unity/env"; fi
